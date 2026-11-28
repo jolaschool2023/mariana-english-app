@@ -1,0 +1,62 @@
+MARIANA XD COOL — AVENTURA DEL INGLÉS
+======================================
+
+¿QUÉ ES?
+Un juego para aprender inglés con los personajes de:
+Descendants 1–5 · Zombies 1–4 · High School Musical 1–3 · Harry Potter 1–8 ·
+Big City Greens · Phineas y Ferb · El Fantasma y Molly McGee ·
+Shakespeare (Romeo y Julieta, Macbeth, Hamlet, La Tempestad, Otelo, El Mercader de Venecia) ·
+El canal Mariana XD Cool (tú y Nina, la schnauzer blanca y plomo).
+
+¿CÓMO SE JUEGA?
+1. Abre juego-ingles.html en tu navegador (doble clic) o entra a:
+   http://localhost:8096/ingles-app/juego-ingles.html
+   (usando el server.js de la carpeta padre con `node server.js`)
+2. Escribe tu nombre, toca tu edad y di cuánto sabes de inglés.
+3. El juego calcula automáticamente tu punto de partida y qué debes aprender
+   primero:
+   - Edad + "Nada todavía"   → empieza fácil (palabras sueltas y frases cortas, A1)
+   - Edad + "Un poquito"     → frases del día a día (A2)
+   - Edad + "Bastante/Mucho" → oraciones largas, conectores y expresiones (B1)
+4. Responde bien 3 seguidas para SUBIR de nivel, o falla 2 seguidas para BAJAR.
+   Hay 6 niveles: 🟢 Fácil · 🟡 Medio · 🔵 Difícil · 🔴 Experto ·
+   🟣 Maestro · 🌟 Campeón (máximo). El reto se adapta mientras juegas.
+5. Cada misión tiene 5 preguntas. Para pasar necesitas 3 de 5 correctas:
+   5/5 → ⭐⭐⭐ · 4/5 → ⭐⭐ · 3/5 → ⭐
+6. Ganas monedas (las puedes gastar en pistas 💡), XP y estrellas para abrir
+   los 9 mundos. Todas las palabras que aciertes se guardan en tu
+   "📖 Mi diccionario" (puedes escucharlas tocando 🔊).
+
+ARCHIVOS DEL JUEGO (carpeta ingles-app/)
+- juego-ingles.html  → la página principal
+- estilos-ingles.css → colores y diseño
+- datos-ingles.js    → TODO el contenido: mundos, personajes, preguntas, insignias
+- juego-ingles.js    → la lógica del juego (mapa, misiones, adaptativo, guardado)
+- INSTRUCCIONES-JUEGO.txt → este archivo
+(server.js está en la carpeta padre; es opcional, también funciona con doble clic)
+
+¿QUIERES CAMBIAR ALGO?
+Abre datos-ingles.js con el Bloc de notas o Notepad++. Cada pregunta es una
+línea como esta:
+
+  mc(2, "I can do magic.", "Puedo hacer magia.", ["Puedo ver la magia.", "Hice magia ayer.", "Quiero más magia."], "can + verbo = puedo + verbo."),
+
+  mc  = frase inglesa → eliges su significado en español
+  inv = frase española → eliges la traducción al inglés
+  lis = escuchas el inglés → eliges su significado
+  ord = ordenas las palabras para formar la frase
+  who = descripción del personaje → adivinas quién es
+  d   = dificultad: 1 (fácil), 2 (media), 3 (difícil)
+
+Cambia las frases, agrega preguntas nuevas o convierte el mundo "Mariana XD Cool"
+en algo más personal (por ejemplo, tus videos y frases reales del canal).
+Guarda el archivo y recarga la página en el navegador.
+
+EL PROGRESO se guarda solo: cada acierto, moneda, estrella y hasta la misión a medias
+queda guardada (si cierras el navegador en mitad de una, en el mapa aparece el botón
+"▶ Continuar misión").
+Si quieres empezar de cero, toca el botón "🗑️ Borrar" (en el mapa o en Mi progreso):
+borra estrellas, monedas, XP, diccionario e insignias — y te lleva al
+cuestionario de inicio (nombre, edad y nivel de inglés) para empezar de nuevo.
+
+Creado para el canal Mariana XD Cool · Hecho con HTML, CSS y JavaScript puro.
