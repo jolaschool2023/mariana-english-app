@@ -28,6 +28,7 @@ El canal Mariana XD Cool (tú y Nina, la schnauzer blanca y plomo).
    "📖 Mi diccionario" (puedes escucharlas tocando 🔊).
 
 ARCHIVOS DEL JUEGO (carpeta ingles-app/)
+- index.html         → entrada del juego (para Vercel/GitHub Pages; redirige al juego)
 - juego-ingles.html  → la página principal
 - estilos-ingles.css → colores y diseño
 - datos-ingles.js    → TODO el contenido: mundos, personajes, preguntas, insignias
@@ -58,5 +59,12 @@ queda guardada (si cierras el navegador en mitad de una, en el mapa aparece el b
 Si quieres empezar de cero, toca el botón "🗑️ Borrar" (en el mapa o en Mi progreso):
 borra estrellas, monedas, XP, diccionario e insignias — y te lleva al
 cuestionario de inicio (nombre, edad y nivel de inglés) para empezar de nuevo.
+
+PARA SUBIRLO A VERCEL / GITHUB PAGES
+- Sube el contenido de la carpeta ingles-app/ a tu repo (o, en Vercel, pon
+  "Root Directory" = ingles-app). El archivo index.html es la entrada: abre
+  la URL de Vercel directamente y te manda al juego.
+- Si el repo tiene más carpetas, no cambies el index.html de Minecraft: solo
+  configura la carpeta ingles-app como raíz del deploy.
 
 Creado para el canal Mariana XD Cool · Hecho con HTML, CSS y JavaScript puro.
